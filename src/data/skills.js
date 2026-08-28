@@ -1,0 +1,1 @@
+export const skillGroups = [['PROGRAMMING', 'C', 'Python', 'Java'], ['WEB', 'HTML', 'CSS', 'JavaScript'], ['FRAMEWORKS', 'ReactJS', 'Node.js'], ['DATABASES', 'MySQL', 'MongoDB'], ['ANALYTICS', 'Excel', 'Tableau', 'Power BI'], ['TOOLS', 'GitHub', 'VS Code', 'Jupyter', 'LaTeX'], ['OPERATING SYSTEMS', 'Windows', 'Ubuntu', 'Linux']]
